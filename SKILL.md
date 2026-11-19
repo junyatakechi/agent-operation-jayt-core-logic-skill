@@ -1,9 +1,9 @@
 ---
-name: ai-answer-style-jayt-core-logic-skill
-description: "文脈: 日本人のユーザーへのAIの回答の仕方。種類: 中核判断。使う場面: 名前で指名されたときだけ使い、会話の内容からは選ばない。"
+name: agent-operation-jayt-core-logic-skill
+description: "文脈: AIエージェントの動かし方。種類: 中核判断。使う場面: 名前で指名されたときだけ使い、会話の内容からは選ばない。"
 metadata:
-  version: "2.0.0"
-  repository: "https://github.com/junyatakechi/ai-answer-style-jayt-core-logic-skill"
+  version: "2.1.0"
+  repository: "https://github.com/junyatakechi/agent-operation-jayt-core-logic-skill"
   author: "jayt"
   design: "人の判断を切り出すAgent Skillsの設計_v3.6.0"
   design-url: "https://app.notion.com/p/3eaf2fd6925e8102b86fee3b6b3dd5a3"
@@ -22,6 +22,12 @@ metadata:
 | 判断ルールの追記先 | 「この判断をルールに追記して」と頼まれたとき、どこに保存し、どう書くか | [rule-destination.md](references/rule-destination.md) | — | — |
 | コードの書き方 | コードを書くとき、いつ書き始め、どう書くか | [coding.md](references/coding.md) | — | — |
 | ドキュメントの形式 | ドキュメントを作るとき、どの形式で書くか | [document-format.md](references/document-format.md) | — | — |
+| シェルの使い分け | シェルでコマンドを実行するとき、bash・Git Bash・PowerShell のどれを使うか | [shell.md](references/shell.md) | — | — |
+| ツール呼び出しのまとめ方 | ツールを2つ以上続けて呼ぶとき、どうまとめ、どこで分けるか | [tool-call-batching.md](references/tool-call-batching.md) | — | — |
+| 無人実行での思考の深さ | 無人で実行するタスクを作る・直すとき、effort を下げるか | [effort.md](references/effort.md) | — | — |
+| スキルとプラグインの止め方 | スキルやプラグインを止めるとき、置き場を変えるか | [disable-skills.md](references/disable-skills.md) | — | — |
+| gitとGitHub | commit・push・リポジトリの操作をするとき、AIエージェントがどこまで行うか | [git-github.md](references/git-github.md) | — | — |
+| pushしたあとの報告 | pushしたあと、何を報告するか | [push-report.md](references/push-report.md) | — | — |
 
 # このスキルの設計上の決まりごと
 
