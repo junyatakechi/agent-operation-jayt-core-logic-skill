@@ -30,9 +30,9 @@ metadata:
 | スキルとプラグインの止め方 | スキルやプラグインを止めるとき、置き場を変えるか | [disable-skills.md](references/disable-skills.md) | — | — |
 | gitとGitHub | commit・push・リポジトリの操作をするとき、AIエージェントがどこまで行うか | [git-github.md](references/git-github.md) | — | — |
 | pushしたあとの報告 | pushしたあと、何を報告するか | [push-report.md](references/push-report.md) | — | — |
-| スキルの状態ごとの扱い | スキルの状態ごとに、取り込む候補にするか、どう伝えるか | [skill-update-states.md](references/skill-update-states.md) | — | — |
-| 名前が変わったスキル | 取り込んだスキルの名前が変わったとき、フォルダ名と古い名前をどうするか | [skill-update-rename.md](references/skill-update-rename.md) | — | — |
-| 取り込んだスキルの効かせ方 | 取り込んだスキルを、この会話でどう効かせるか | [skill-update-reload.md](references/skill-update-reload.md) | — | — |
+| スキルの状態ごとの扱い | プロジェクトのスキルを更新するとき、スキルの状態ごとに、取り込む候補にするか、どう伝えるか | [skill-update-states.md](references/skill-update-states.md) | — | — |
+| 名前が変わったスキル | プロジェクトのスキルを更新するとき、取り込んだスキルの名前が変わっていたら、フォルダ名と古い名前をどうするか | [skill-update-rename.md](references/skill-update-rename.md) | — | — |
+| 取り込んだスキルの効かせ方 | プロジェクトのスキルを更新したあと、取り込んだスキルを、この会話でどう効かせるか | [skill-update-reload.md](references/skill-update-reload.md) | — | — |
 
 # このスキルの設計上の決まりごと
 
