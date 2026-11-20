@@ -20,14 +20,6 @@ git clone https://github.com/junyatakechi/agent-operation-jayt-core-logic-skill.
 
 ## セットアップ
 
-### 会話の最初に読み込ませる
-
-すべての作業に当てはめるので、会話の最初に読み込ませる。使うフォルダの `AGENTS.md` か `CLAUDE.md`（全プロジェクトなら `~/.claude/CLAUDE.md`）に、次の1文を書く。
-
-```markdown
-会話を始めたら、最初に `/agent-operation-jayt-core-logic-skill` を読み込み、以降のすべての作業に当てはめてください。
-```
-
 ### GitHub CLIにログインする
 
 GitHubを操作させるなら、GitHub CLIにログインしておく。
@@ -38,7 +30,7 @@ gh auth login
 
 ## 使い方
 
-主に、セットアップの1文で会話の最初に読み込まれ、以降のすべての作業に当てはめられる。
+主に、アプリケーションスキルから呼ばれる。
 直接聞くときも、`/agent-operation-jayt-core-logic-skill` で名前を指名する。指名しないと、このスキルは読み込まれない。
 
 - 「/agent-operation-jayt-core-logic-skill この判断はどこに追記すればいい？」
