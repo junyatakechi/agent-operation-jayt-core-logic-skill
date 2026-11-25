@@ -2,7 +2,7 @@
 name: agent-operation-jayt-core-logic-skill
 description: "文脈: AIエージェントの動かし方。種類: 中核判断。使う場面: 名前で指名されたときだけ使い、会話の内容からは選ばない。"
 metadata:
-  skill-version: "2.10.0"
+  skill-version: "2.11.0"
   design-name: "人の判断を切り出すAgent Skillsの設計"
   design-version: "6.0.1"
   design-url: "https://app.notion.com/p/3eaf2fd6925e8102b86fee3b6b3dd5a3"
@@ -18,7 +18,7 @@ metadata:
 | 不具合の原因調査 | 不具合や想定外の挙動の原因を調べるとき、どこから調べ、どう原因を確かめるか | [debugging.md](references/debugging.md) | — | — |
 | 確認の取り方 | 指示者の確認を取ってから進める作業で、確認してほしい中身をどう見せ、いつ反映するか | [confirmation.md](references/confirmation.md) | — | — |
 | 判断の任せ方 | 作業を任されたとき、どの判断を推奨案で進め、いつ止まって聞くか | [delegation.md](references/delegation.md) | `confirmation.md` | — |
-| 報告のまとめ方 | 作業の区切りで報告するとき、いつ出し、何をどの順で書くか | [report.md](references/report.md) | `delegation.md` | — |
+| 報告のまとめ方 | 作業の区切りで報告するとき、いつ出し、何をどの順で書くか | [report.md](references/report.md) | `delegation.md`・`timezone.md` | — |
 | 判断ルールの追記先 | 「この判断をルールに追記して」と頼まれたとき、どこに保存し、どう書くか | [rule-destination.md](references/rule-destination.md) | — | — |
 | コードの書き方 | コードを書くとき、いつ書き始め、どう書くか | [coding.md](references/coding.md) | — | — |
 | ドキュメントの形式 | ドキュメントを作るとき、どの形式で書くか | [document-format.md](references/document-format.md) | — | — |
