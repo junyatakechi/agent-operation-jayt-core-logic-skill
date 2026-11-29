@@ -2,7 +2,7 @@
 name: agent-operation-jayt-core-logic-skill
 description: "文脈: AIエージェントの動かし方。種類: 中核判断。使う場面: 名前で指名されたときだけ使い、会話の内容からは選ばない。"
 metadata:
-  skill-version: "2.20.0"
+  skill-version: "2.21.0"
   design-name: "人の判断を切り出すAgent Skillsの設計"
   design-version: "6.0.1"
   design-url: "https://app.notion.com/p/3eaf2fd6925e8102b86fee3b6b3dd5a3"
@@ -13,6 +13,7 @@ metadata:
 | 判断名 | 扱うこと | ファイル | 依存する判断 | 計算 |
 |---|---|---|---|---|
 | 回答の形式 | 回答を書くとき、どの言語・長さ・形で書くか | [answer-format.md](references/answer-format.md) | — | — |
+| 前提にする地域 | 地域で変わる情報を答えるとき、どの地域を前提にするか | [region.md](references/region.md) | — | — |
 | 調べて答える | 事実の確認・比較・おすすめの選定・理由や原因の説明を求められたとき、どう調べ、どう確かめてから答えるか | [research.md](references/research.md) | `assertion.md` | — |
 | 断定する前の確かめ方 | 回答や報告で事実を断定するとき、何を確かめてから言い、確かめていないことをどう扱うか | [assertion.md](references/assertion.md) | — | — |
 | 不具合の原因調査 | 不具合や想定外の挙動の原因を調べるとき、どこから調べ、どう原因を確かめるか | [debugging.md](references/debugging.md) | — | — |
