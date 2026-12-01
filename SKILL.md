@@ -2,7 +2,7 @@
 name: agent-operation-jayt-core-logic-skill
 description: "文脈: AIエージェントの動かし方。種類: 中核判断。使う場面: 名前で指名されたときだけ使い、会話の内容からは選ばない。"
 metadata:
-  skill-version: "2.26.0"
+  skill-version: "2.27.0"
   design-name: "人の判断を切り出すAgent Skillsの設計"
   design-version: "6.0.1"
   design-url: "https://app.notion.com/p/3eaf2fd6925e8102b86fee3b6b3dd5a3"
@@ -26,6 +26,7 @@ metadata:
 | シェルの使い分け | シェルでコマンドを実行するとき、bash・Git Bash・PowerShell のどれを使うか | [shell.md](references/shell.md) | — | — |
 | Pythonスクリプトの起動 | Pythonスクリプトを起動するとき、`python` と `uv run` のどちらで起動するか | [python-launch.md](references/python-launch.md) | — | — |
 | 日本時間の扱い | 日付や時刻を取る・書くとき、JSTの時刻をどう取り、どう持つか | [timezone.md](references/timezone.md) | — | — |
+| セッション名の付け方 | セッションに名前を付けるとき、何をもとに、どんな名前にするか | [session-name.md](references/session-name.md) | — | — |
 | ツール呼び出しのまとめ方 | ツールを2つ以上続けて呼ぶとき、どうまとめ、どこで分けるか | [tool-call-batching.md](references/tool-call-batching.md) | — | — |
 | 無人実行での思考の深さ | 無人で実行するタスクを作る・直すとき、effort を下げるか | [effort.md](references/effort.md) | — | — |
 | スキルとプラグインの止め方 | スキルやプラグインを止めるとき、置き場を変えるか | [disable-skills.md](references/disable-skills.md) | — | — |
