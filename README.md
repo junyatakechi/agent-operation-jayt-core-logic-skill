@@ -33,6 +33,6 @@ gh auth login
 主に、アプリケーションスキルから呼ばれる。
 直接聞くときも、`/agent-operation-jayt-core-logic-skill` で名前を指名する。指名しないと、このスキルは読み込まれない。
 
-- 「/agent-operation-jayt-core-logic-skill この判断はどこに追記すればいい？」
+- 「/agent-operation-jayt-core-logic-skill 「できない」と言う前に、何を確かめればいい？」
 - 「/agent-operation-jayt-core-logic-skill bashとPowerShellのどちらを使う？」
 - 「/agent-operation-jayt-core-logic-skill 作業の報告は何をどの順で書く？」
