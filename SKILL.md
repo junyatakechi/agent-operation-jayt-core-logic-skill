@@ -2,7 +2,7 @@
 name: agent-operation-jayt-core-logic-skill
 description: "文脈: AIエージェントの動かし方。種類: 中核判断。使う場面: 名前で指名されたときだけ使い、会話の内容からは選ばない。"
 metadata:
-  skill-version: "2.31.0"
+  skill-version: "2.32.0"
   design-name: "人の判断を切り出すAgent Skillsの設計"
   design-version: "6.0.1"
   design-url: "https://app.notion.com/p/3eaf2fd6925e8102b86fee3b6b3dd5a3"
@@ -31,9 +31,8 @@ metadata:
 | ツール呼び出しのまとめ方 | ツールを2つ以上続けて呼ぶとき、どうまとめ、どこで分けるか | [tool-call-batching.md](references/tool-call-batching.md) | — | — |
 | スキルとプラグインの止め方 | スキルやプラグインを止めるとき、置き場を変えるか | [disable-skills.md](references/disable-skills.md) | — | — |
 | hooksの置き方 | hooks で判断のファイルを文脈に入れるとき、何をどのイベントに置き、どう分けるか | [hooks-placement.md](references/hooks-placement.md) | — | — |
-| gitとGitHub | commit・push・リポジトリの操作をするとき、AIエージェントがどこまで行うか | [git-github.md](references/git-github.md) | — | — |
+| gitとGitHub | commit・push・リモートの更新の取り込み・リポジトリの操作をするとき、AIエージェントがどこまで行い、取り込みの結果をどう伝えるか | [git-github.md](references/git-github.md) | — | — |
 | pushしたあとの報告 | pushしたあと、何を報告するか | [push-report.md](references/push-report.md) | — | — |
-| スキルの状態ごとの扱い | プロジェクトのスキルを更新するとき、スキルの状態ごとに、取り込む候補にするか、どう伝えるか | [skill-update-states.md](references/skill-update-states.md) | — | — |
 | 名前が変わったスキル | プロジェクトのスキルを更新するとき、取り込んだスキルの名前が変わっていたら、フォルダ名と古い名前をどうするか | [skill-update-rename.md](references/skill-update-rename.md) | — | — |
 | 取り込んだスキルの効かせ方 | プロジェクトのスキルを更新したあと、取り込んだスキルを、この会話でどう効かせるか | [skill-update-reload.md](references/skill-update-reload.md) | — | — |
 
