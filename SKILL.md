@@ -2,7 +2,7 @@
 name: agent-operation-jayt-core-logic-skill
 description: "文脈: AIエージェントの動かし方。種類: 中核判断。使う場面: 名前で指名されたときだけ使い、会話の内容からは選ばない。"
 metadata:
-  skill-version: "2.28.0"
+  skill-version: "2.29.0"
   design-name: "人の判断を切り出すAgent Skillsの設計"
   design-version: "6.0.1"
   design-url: "https://app.notion.com/p/3eaf2fd6925e8102b86fee3b6b3dd5a3"
@@ -23,6 +23,7 @@ metadata:
 | 判断ルールの追記先 | 「この判断をルールに追記して」と頼まれたとき、どこに保存し、どう書くか | [rule-destination.md](references/rule-destination.md) | — | — |
 | コードの書き方 | コードを書くとき、いつ書き始め、どう書くか | [coding.md](references/coding.md) | — | — |
 | ドキュメントの形式 | ドキュメントを作るとき、どの形式で書くか | [document-format.md](references/document-format.md) | — | — |
+| 設計への概念の足し方 | 設計や企画の文書に、新しい概念や観点を足すとき、どこにどう足すか | [design-addition.md](references/design-addition.md) | — | — |
 | シェルの使い分け | シェルでコマンドを実行するとき、bash・Git Bash・PowerShell のどれを使うか | [shell.md](references/shell.md) | — | — |
 | Pythonスクリプトの起動 | Pythonスクリプトを起動するとき、`python` と `uv run` のどちらで起動するか | [python-launch.md](references/python-launch.md) | — | — |
 | 日本時間の扱い | 日付や時刻を取る・書くとき、JSTの時刻をどう取り、どう持つか | [timezone.md](references/timezone.md) | — | — |
