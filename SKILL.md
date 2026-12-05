@@ -2,7 +2,7 @@
 name: agent-operation-jayt-core-logic-skill
 description: "文脈: AIエージェントの動かし方。種類: 中核判断。使う場面: 名前で指名されたときだけ使い、会話の内容からは選ばない。"
 metadata:
-  skill-version: "2.34.0"
+  skill-version: "2.35.0"
   design-name: "人の判断を切り出すAgent Skillsの設計"
   design-version: "6.0.1"
   design-url: "https://app.notion.com/p/3eaf2fd6925e8102b86fee3b6b3dd5a3"
@@ -29,6 +29,8 @@ metadata:
 | 日本時間の扱い | 日付や時刻を取る・書くとき、JSTの時刻をどう取り、どう持つか | [timezone.md](references/timezone.md) | — | — |
 | セッション名の付け方 | セッションに名前を付けるとき、何をもとに、どんな名前にするか | [session-name.md](references/session-name.md) | — | — |
 | ツール呼び出しのまとめ方 | ツールを2つ以上続けて呼ぶとき、どうまとめ、どこで分けるか | [tool-call-batching.md](references/tool-call-batching.md) | — | — |
+| スキルの置き場 | スキルをプロジェクトに置くとき、どこに置き、Claude Code と Codex の両方からどう読ませるか | [skill-placement.md](references/skill-placement.md) | — | — |
+| claude.ai のスキルを読ませない | Claude Code に、claude.ai のスキルとプラグインを読ませないとき、どの設定をどこに書くか | [claude-ai-skills.md](references/claude-ai-skills.md) | — | — |
 | hooksの置き方 | hooks で判断のファイルを文脈に入れるとき、何をどのイベントに置き、どう分けるか | [hooks-placement.md](references/hooks-placement.md) | — | — |
 | gitとGitHub | commit・push・リモートの更新の取り込み・リポジトリの操作をするとき、AIエージェントがどこまで行い、取り込みとpushの結果をどう伝えるか | [git-github.md](references/git-github.md) | — | — |
 | 名前が変わったスキル | プロジェクトのスキルを更新するとき、取り込んだスキルの名前が変わっていたら、フォルダ名と古い名前をどうするか | [skill-update-rename.md](references/skill-update-rename.md) | — | — |
