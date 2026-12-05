@@ -1,7 +1,7 @@
 ---
 sources:
   S1:
-    name: "Claude CodeとCodexのスキル置き場の共通化"
+    name: "Claude CodeとCodexのスキルと指示の共通化"
     url: "https://app.notion.com/p/42df2fd6925e81349676d9ceae7d8d58"
     checked: "2026-12-05"
 ---
