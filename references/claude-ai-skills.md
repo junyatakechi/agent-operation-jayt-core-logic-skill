@@ -27,15 +27,15 @@ claude.ai で使うために作ったスキルとプラグインは、Claude Cod
 1. （知見）読ませると、使わないスキルの description まで毎ターン文脈に載る。止めても claude.ai の側は変わらず、claude.ai では今までどおり使える。（出典：S1）
 2. （原因）claude.ai だけで使うつもりで作ったスキルが、Claude Code のスキルの一覧にも出ていた。（発生日：2026-11-24）
 
-### 2. 設定は `~/.claude/settings.json` に書き、プロジェクトの設定に書かない
+### 2. 読ませないための設定は、ユーザー全体の `~/.claude/settings.json` に書き、プロジェクトの設定に書かない
 
-設定は `~/.claude/settings.json` に書く。プロジェクトの `.claude/settings.json` に書かない。
+claude.ai のスキルとプラグインを Claude Code に読ませないための設定（答え方3の `enabledPlugins` と、`syncClaudeAiSkills`・`syncClaudeAiPlugins`）は、ユーザー全体の `~/.claude/settings.json` に書く。プロジェクトの `.claude/settings.json` には書かない。
 
 1. （知見）`syncClaudeAiSkills` と `syncClaudeAiPlugins` は、プロジェクトの `.claude/settings.json` に書いても読まれない。設定ファイルはプロジェクトの親フォルダを辿らないので、すべてのプロジェクトに効かせるには `~/.claude/settings.json` に置く。（出典：S1）
 
-### 3. Claude Desktop 用とターミナル用の、2種類の設定を両方書く
+### 3. 読ませないための設定は、Claude Desktop 用とターミナル用の2種類を両方書く
 
-次の2種類を、両方書く。片方だけで済ませない。
+claude.ai のスキルとプラグインを Claude Code に読ませないための設定は、次の2種類を両方書く。片方だけで済ませない。
 
 | 使い方 | 書く設定 |
 |---|---|
