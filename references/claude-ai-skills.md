@@ -1,8 +1,8 @@
 ---
 sources:
   S1:
-    name: "Claude CodeとCodexのスキルと指示の共通化"
-    url: "https://app.notion.com/p/42df2fd6925e81349676d9ceae7d8d58"
+    name: "Agentのプロジェクトフォルダ構造案"
+    url: "https://app.notion.com/p/42df2fd6925e81a4bd6eeab5fa13186a"
     checked: "2026-12-05"
 ---
 
@@ -18,7 +18,7 @@ Claude Code に、claude.ai のスキルとプラグインを読ませないと�
 
 元の文書を写す判断。
 
-- （知見）元の文書の「1-4. claude.ai のスキルとプラグインを読ませない」を写した。（出典：S1）
+- （知見）元の文書の「2-4. claude.ai のスキルとプラグインを読ませない」を写した。（出典：S1）
 
 ### 1. claude.ai のスキルとプラグインは、Claude Code に読ませない
 
