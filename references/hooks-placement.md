@@ -1,7 +1,7 @@
 ---
 sources:
   S1:
-    name: "[WIP] Claude CodeとCodexのスキル共通化設計とハーネス"
+    name: "[WIP] Claude CodeとCodexのハーネスとプロジェクトフォルダ構造"
     url: "https://app.notion.com/p/3a6f2fd6925e81d1ad9ae2a79c86e13c"
     checked: "2026-11-25"
 ---
