@@ -2,7 +2,7 @@
 name: agent-operation-jayt-core-logic-skill
 description: "文脈: AIエージェントの動かし方。種類: 中核判断。使う場面: 名前で指名されたときだけ使い、会話の内容からは選ばない。"
 metadata:
-  skill-version: "2.40.0"
+  skill-version: "2.41.0"
   design-name: "人の判断を切り出すAgent Skillsの設計"
   design-version: "6.0.1"
   design-url: "https://zenn.dev/jayt/articles/agent-skills-judgment-extraction"
@@ -25,6 +25,7 @@ metadata:
 | コードの書き方 | コードを書くとき、いつ書き始め、どう書くか | [coding.md](references/coding.md) | — | — |
 | ドキュメントの形式 | ドキュメントを作るとき、どの形式で書くか | [document-format.md](references/document-format.md) | — | — |
 | 文脈への概念の当てはめ | 文書を編集するときや質問に答えるとき、指示者が出した概念や観点を、元の文脈にどう合わせて考えるか | [context-fit.md](references/context-fit.md) | — | — |
+| 依存の見極め | 文書・判断・スキル・ファイル・作業などを、分ける・まとめる・並べる・参照させる・直すとき、何が何に依存し、何が依存しないかをどう見極め、どう扱うか | [dependency.md](references/dependency.md) | — | — |
 | シェルの使い分け | シェルでコマンドを実行するとき、bash・Git Bash・PowerShell のどれを使うか | [shell.md](references/shell.md) | — | — |
 | Pythonスクリプトの起動 | Pythonスクリプトを起動するとき、`python` と `uv run` のどちらで起動するか | [python-launch.md](references/python-launch.md) | — | — |
 | 日本時間の扱い | 日付や時刻を取る・書くとき、JSTの時刻をどう取り、どう持つか | [timezone.md](references/timezone.md) | — | — |
