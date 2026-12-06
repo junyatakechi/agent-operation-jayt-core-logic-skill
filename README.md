@@ -12,11 +12,11 @@ AIエージェントをどう動かすかについて、作成者が下した中
 
 ## インストール
 
-```bash
-git clone https://github.com/junyatakechi/agent-operation-jayt-core-logic-skill.git ~/.claude/skills/agent-operation-jayt-core-logic-skill
-```
+プロジェクトのフォルダで、`.agents/skills/` にクローンする。
 
-特定のプロジェクトだけで使うなら、`<プロジェクト>/.claude/skills/` の中でクローンする。
+```bash
+git clone https://github.com/junyatakechi/agent-operation-jayt-core-logic-skill.git .agents/skills/agent-operation-jayt-core-logic-skill
+```
 
 ## セットアップ
 
