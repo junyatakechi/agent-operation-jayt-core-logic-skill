@@ -102,7 +102,7 @@ pushしたら、報告に次の列の表を書く。1行に、変えた箇所を
 
 ### 13. pushが別のアカウントで拒まれたら、所有者ごとにアカウントを分け、両方を同時に使う
 
-GitHubに2つ以上のアカウントでログインしていて、pushが、そのリポジトリへpushできないアカウントで拒まれたら（403）、push先のリポジトリの所有者ごとに、使うアカウントをgitの設定で分ける。所有者のURL（`https://github.com/<所有者>`）ごとに資格情報のヘルパーを置き、そのアカウントの `gh` のトークンを返させる。ほかの所有者は、今までの資格情報のヘルパーのまま使う。変える前に `~/.gitconfig` の控えを取る。どのアカウントも、消したりログアウトしたりしない。`gh auth setup-git` で、github.com のすべてを `gh` の有効なアカウントに任せない。pushのたびに `-c credential.helper=` で資格情報のヘルパーを差し替えて済ませない。
+GitHubに2つ以上のアカウントでログインしていて、pushが、そのリポジトリへpushできないアカウントで拒まれたら（403）、push先のリポジトリの所有者ごとに、使うアカウントをgitの設定で分ける。所有者のURL（`https://github.com/<所有者>`）ごとに資格情報のヘルパーを置き、そのアカウントの `gh` のトークンを返させる。ほかの所有者は、今までの資格情報のヘルパーのまま使う。どのアカウントも、消したりログアウトしたりしない。`gh auth setup-git` で、github.com のすべてを `gh` の有効なアカウントに任せない。pushのたびに `-c credential.helper=` で資格情報のヘルパーを差し替えて済ませない。
 
 1. （原因）スキルのリポジトリへのpushで、Git Credential Manager が、別の用途のアカウントの資格情報を返し、403で拒まれた。`gh` では、pushできるアカウントが有効になっていた。（発生日：2026-12-06）
 2. （根拠）作成者が指示した。拒まれた側のアカウントは、別の用途で使っていた。（決定日：2026-12-06）
@@ -135,12 +135,4 @@ GitHubに2つ以上のアカウントでログインしていて、pushが、そ
 
 ## 道具
 
-答え方13：Git Bash で、所有者ごとに次のとおり設定する。1行目で、それより前に読んだ資格情報のヘルパーを外し、2行目で、`gh` のトークンを返させる。
-
-```bash
-cp ~/.gitconfig ~/.gitconfig.bak-<YYYY-MM-DD>
-git config --global credential.https://github.com/<所有者>.helper ""
-git config --global --add credential.https://github.com/<所有者>.helper '!f() { test "$1" = get || exit 0; echo username=<アカウント>; echo "password=$(gh auth token --user <アカウント>)"; }; f'
-```
-
-戻すときは、`git config --global --remove-section credential.https://github.com/<所有者>` を実行する。
+なし
