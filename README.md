@@ -5,7 +5,7 @@ AIエージェントをどう動かすかについて、作成者が下した中
 
 ## 必要なもの
 
-- [Claude Code](https://docs.claude.com/en/docs/claude-code/overview)
+- [Claude Code](https://docs.claude.com/en/docs/claude-code/overview) か [Codex](https://developers.openai.com/codex)
 - Windowsで使うなら [Git for Windows](https://gitforwindows.org/)（Git Bashを使うため）
 - GitHubを操作させるなら [GitHub CLI](https://cli.github.com/)（`gh`）
 - [Claude in Chrome](https://code.claude.com/docs/en/chrome)（Xの投稿を直接検索させるときだけ）
@@ -33,7 +33,7 @@ gh auth login
 ## 使い方
 
 主に、アプリケーションスキルから呼ばれる。
-直接聞くときも、`/agent-operation-jayt-core-logic-skill` で名前を指名する。指名しないと、このスキルは読み込まれない。
+直接聞くときも、`/agent-operation-jayt-core-logic-skill` で名前を指名する。指名しないと、このスキルは読み込まれない。Codex では、例の `/` を `$` に替えて指名する。
 
 - 「/agent-operation-jayt-core-logic-skill 「できない」と言う前に、何を確かめればいい？」
 - 「/agent-operation-jayt-core-logic-skill bashとPowerShellのどちらを使う？」
