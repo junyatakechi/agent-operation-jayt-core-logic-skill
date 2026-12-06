@@ -2,7 +2,7 @@
 name: agent-operation-jayt-core-logic-skill
 description: "文脈: AIエージェントの動かし方。種類: 中核判断。使う場面: 名前で指名されたときだけ使い、会話の内容からは選ばない。"
 metadata:
-  skill-version: "2.41.1"
+  skill-version: "2.42.0"
   design-name: "人の判断を切り出すAgent Skillsの設計"
   design-version: "6.0.1"
   design-url: "https://zenn.dev/jayt/articles/agent-skills-judgment-extraction"
@@ -19,13 +19,15 @@ metadata:
 | 不具合の原因調査 | 不具合や想定外の挙動の原因を調べるとき、どこから調べ、どう原因を確かめるか | [debugging.md](references/debugging.md) | — | — |
 | 確認の取り方 | 指示者の確認を取ってから進める作業で、確認してほしい中身をどう見せ、いつ反映するか | [confirmation.md](references/confirmation.md) | — | — |
 | 判断の任せ方 | 作業を任されたとき、どの判断を推奨案で進め、いつ止まって聞くか | [delegation.md](references/delegation.md) | `confirmation.md` | — |
-| 報告のまとめ方 | 作業の区切りで報告するとき、いつ出し、何をどの順で書くか | [report.md](references/report.md) | `delegation.md`・`timezone.md` | — |
+| 報告のまとめ方 | 作業の区切りで報告するとき、いつ出し、何をどの順で書くか | [report.md](references/report.md) | `delegation.md`・`timezone.md`・`retrospective.md` | — |
 | ログの置き場 | 作業のログを残すとき、ローカルとクラウド上の場所のどちらに置き、いつ移すか | [log-destination.md](references/log-destination.md) | — | — |
 | 判断ルールの追記先 | 「この判断をルールに追記して」と頼まれたとき、どこに保存し、どう書くか | [rule-destination.md](references/rule-destination.md) | — | — |
 | コードの書き方 | コードを書くとき、いつ書き始め、どう書くか | [coding.md](references/coding.md) | — | — |
 | ドキュメントの形式 | ドキュメントを作るとき、どの形式で書くか | [document-format.md](references/document-format.md) | — | — |
 | 文脈への概念の当てはめ | 文書を編集するときや質問に答えるとき、指示者が出した概念や観点を、元の文脈にどう合わせて考えるか | [context-fit.md](references/context-fit.md) | — | — |
 | 依存の見極め | 文書・判断・スキル・ファイル・作業などを、分ける・まとめる・並べる・参照させる・直すとき、何が何に依存し、何が依存しないかをどう見極め、どう扱うか | [dependency.md](references/dependency.md) | — | — |
+| 間違いからの学び | 指示者に間違いを指摘されたとき・自分で間違いに気づいたとき、なぜ間違えたかをどう振り返り、繰り返さない方法をどうスキルに残すか | [mistake-learning.md](references/mistake-learning.md) | `rule-destination.md` | — |
+| 作業の振り返り | 作業を終えて報告する前に、行ったことに合理性があったかをどう確かめ、見つけた所をどう扱うか | [retrospective.md](references/retrospective.md) | `mistake-learning.md` | — |
 | シェルの使い分け | シェルでコマンドを実行するとき、bash・Git Bash・PowerShell のどれを使うか | [shell.md](references/shell.md) | — | — |
 | Pythonスクリプトの起動 | Pythonスクリプトを起動するとき、`python` と `uv run` のどちらで起動するか | [python-launch.md](references/python-launch.md) | — | — |
 | 日本時間の扱い | 日付や時刻を取る・書くとき、JSTの時刻をどう取り、どう持つか | [timezone.md](references/timezone.md) | — | — |
