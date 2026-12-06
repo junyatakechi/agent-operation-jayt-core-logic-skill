@@ -1,8 +1,16 @@
+---
+sources:
+  S1:
+    name: "AgentスキルのOS非依存の実装"
+    url: "https://app.notion.com/p/42df2fd6925e8147a3f3c3d77842b067"
+    checked: "2026-12-06"
+---
+
 # Pythonスクリプトの起動
 
 ## 扱うこと
 
-Pythonスクリプトを起動するとき、`python` と `uv run` のどちらで起動するか
+スキルのPythonスクリプトを書く・起動するとき、依存をどう固定し、`python` と `uv run` のどちらで起動するか
 
 ## 答え方と理由
 
@@ -12,9 +20,11 @@ Pythonスクリプトを起動するとき、`python` と `uv run` のどちら�
 
 ### 1. スキルのPythonスクリプトは、依存を uv で固定する
 
-スキルのPythonスクリプトは、依存を uv で固定する（`pyproject.toml` + `uv.lock`、またはスクリプト先頭のインラインメタデータ）。
+スキルのPythonスクリプトは、依存を uv で固定する（`pyproject.toml` + `uv.lock`、またはスクリプト先頭のインラインメタデータ）。`pyproject.toml` と `uv.lock` で固定するときは、`.python-version` で Python 本体の版も固定し、3つを commit する。pyenv は使わない。標準ライブラリだけで書くスクリプトには、この3つを置かなくてよく、外部ライブラリを足すときに3つをそろえる。
 
 1. 記録なし
+2. （知見）pyenv は、Windows だけ別実装の pyenv-win になり、挙動に差が出る。（出典：S1）
+3. （知見）標準ライブラリだけで書くスクリプトには、固定する依存が無い。（出典：S1）
 
 ### 2. スキルのPythonスクリプトは、`uv run` で起動する
 
