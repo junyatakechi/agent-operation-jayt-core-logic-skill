@@ -18,8 +18,6 @@ AIエージェントをどう動かすかについて、作成者が下した中
 git clone https://github.com/junyatakechi/agent-operation-jayt-core-logic-skill.git .claude/skills/agent-operation-jayt-core-logic-skill
 ```
 
-Codex では、`.claude/skills/` を `.agents/skills/` に替えてクローンする。
-
 ## セットアップ
 
 ### GitHub CLIにログインする
