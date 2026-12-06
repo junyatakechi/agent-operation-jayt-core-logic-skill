@@ -2,7 +2,7 @@
 name: agent-operation-jayt-core-logic-skill
 description: "文脈: AIエージェントの動かし方。種類: 中核判断。使う場面: 名前で指名されたときだけ使い、会話の内容からは選ばない。"
 metadata:
-  skill-version: "2.52.1"
+  skill-version: "2.53.0"
   design-name: "人の判断を切り出すAgent Skillsの設計"
   design-version: "6.0.1"
   design-url: "https://zenn.dev/jayt/articles/agent-skills-judgment-extraction"
@@ -28,7 +28,7 @@ metadata:
 | 依存の見極め | 文書・判断・スキル・ファイル・作業などを、分ける・まとめる・並べる・参照させる・直すとき、何が何に依存し、何が依存しないかをどう見極め、どう扱うか | [dependency.md](references/dependency.md) | — | — |
 | 間違いからの学び | 指示者に間違いを指摘されたとき・自分で間違いに気づいたとき、なぜ間違えたかをどう振り返り、繰り返さない方法をどうスキルに残すか | [mistake-learning.md](references/mistake-learning.md) | `rule-destination.md` | — |
 | 作業の振り返り | 作業を終えて報告する前に、行ったことに合理性があったかをどう確かめ、見つけた所をどう扱うか | [retrospective.md](references/retrospective.md) | `mistake-learning.md` | — |
-| シェルの使い分け | シェルでコマンドを実行するとき、bash・Git Bash・PowerShell のどれを使うか | [shell.md](references/shell.md) | — | — |
+| シェルの使い分け | シェルでコマンドを実行するとき、bash・Git Bash・PowerShell のどれを使い、Windows のプログラムが書いたテキストをどう読むか | [shell.md](references/shell.md) | — | — |
 | Pythonスクリプトの起動 | スキルのPythonスクリプトを書く・起動するとき、依存をどう固定し、`python` と `uv run` のどちらで起動するか | [python-launch.md](references/python-launch.md) | — | — |
 | OSに依らないスクリプト | スキルのスクリプトを書くとき、どの実装手段を選び、OSの差と、bash・Node.js の依存をどう扱うか | [os-independent-scripts.md](references/os-independent-scripts.md) | — | — |
 | 日本時間の扱い | 日付や時刻を取る・書くとき、JSTの時刻をどう取り、どう持つか | [timezone.md](references/timezone.md) | — | — |

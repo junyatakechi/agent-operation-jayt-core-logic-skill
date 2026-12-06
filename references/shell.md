@@ -2,7 +2,7 @@
 
 ## 扱うこと
 
-シェルでコマンドを実行するとき、bash・Git Bash・PowerShell のどれを使うか
+シェルでコマンドを実行するとき、bash・Git Bash・PowerShell のどれを使い、Windows のプログラムが書いたテキストをどう読むか
 
 ## 答え方と理由
 
@@ -27,6 +27,12 @@ Windowsにはbashが無いので、Git Bash（Claude Code の Bash ツール）�
 Windowsで、Git Bashではできないこと（PowerShellのコマンドレットでのレジストリ操作・WMI・COMなど）だけ、PowerShell（Claude Code の PowerShell ツール）を使う。
 
 1. 答え方1の理由1と同じ。
+
+### 4. Windows のプログラムが書いたテキストを Git Bash で読むときは、行末の `\r` を取ってから使う
+
+Windows で動く Python などが書いたテキストを、Git Bash の `read` やコマンドの引数で使うときは、`tr -d '\r'` などで行末の `\r` を取ってから使う。書く側で改行を `\n` に決められるなら、そちらで決めてもよい。
+
+1. （原因）Python で書いたスキル名の一覧を、Git Bash の `read` で読んで取り込むスクリプトに渡したら、行の最後のスキル名に `\r` が付いたまま渡り、各プロジェクトの最後の1件が「gitで管理しているスキルではありません」で取り込めなかった。（発生日：2026-12-06）
 
 ## 判断定数
 
