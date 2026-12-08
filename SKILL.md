@@ -2,7 +2,7 @@
 name: agent-operation-jayt-core-logic-skill
 description: "文脈: AIエージェントの動かし方。種類: 中核判断。使う場面: 名前で指名されたときだけ使い、会話の内容からは選ばない。"
 metadata:
-  skill-version: "2.53.1"
+  skill-version: "2.54.0"
   design-name: "人の判断を切り出すAgent Skillsの設計"
   design-version: "6.0.1"
   design-url: "https://zenn.dev/jayt/articles/agent-skills-judgment-extraction"
@@ -36,6 +36,7 @@ metadata:
 | ツール呼び出しのまとめ方 | ツールを2つ以上続けて呼ぶとき、どうまとめ、どこで分けるか | [tool-call-batching.md](references/tool-call-batching.md) | — | — |
 | スキルの置き場 | スキルをプロジェクトに置くとき、どこに置き、Claude Code と Codex の両方からどう読ませるか | [skill-placement.md](references/skill-placement.md) | — | — |
 | claude.ai のスキルを読ませない | Claude Code に、claude.ai のスキルとプラグインを読ませないとき、どの設定をどこに書くか | [claude-ai-skills.md](references/claude-ai-skills.md) | — | — |
+| 利用上限のあとの自動再開 | Claude の利用上限で作業が止まったとき、リセット後に自動で再開させるには何をし、再開しなかったら何を確かめるか | [usage-limit-resume.md](references/usage-limit-resume.md) | — | — |
 | hooksの置き方 | hooks で判断のファイルを文脈に入れるとき、何をどのイベントに置き、どう分けるか | [hooks-placement.md](references/hooks-placement.md) | — | — |
 | gitとGitHub | commit・push・リモートの更新の取り込み・リポジトリの操作をするとき、AIエージェントがどこまで行い、pushにどのアカウントを使い、取り込みとpushの結果をどう伝えるか | [git-github.md](references/git-github.md) | — | — |
 | 名前が変わったスキル | プロジェクトのスキルを更新するとき、取り込んだスキルの名前が変わっていたら、フォルダ名と古い名前をどうするか | [skill-update-rename.md](references/skill-update-rename.md) | — | — |
