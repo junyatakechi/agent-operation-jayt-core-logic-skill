@@ -2,7 +2,7 @@
 name: agent-operation-jayt-core-logic-skill
 description: "文脈: AIエージェントの動かし方。種類: 中核判断。使う場面: 名前で指名されたときだけ使い、会話の内容からは選ばない。"
 metadata:
-  skill-version: "2.58.0"
+  skill-version: "2.59.0"
   design-name: "人の判断を切り出すAgent Skillsの設計"
   design-version: "6.0.1"
   design-url: "https://zenn.dev/jayt/articles/agent-skills-judgment-extraction"
@@ -33,6 +33,7 @@ metadata:
 | OSに依らないスクリプト | スキルのスクリプトを書くとき、どの実装手段を選び、OSの差と、bash・Node.js の依存をどう扱うか | [os-independent-scripts.md](references/os-independent-scripts.md) | — | — |
 | 日本時間の扱い | 日付や時刻を取る・書くとき、JSTの時刻をどう取り、どう持つか | [timezone.md](references/timezone.md) | — | — |
 | セッション名の付け方 | セッションに名前を付けるとき、何をもとに、どんな名前にするか | [session-name.md](references/session-name.md) | — | — |
+| 別のセッションへの引き継ぎ | 指示者が、作業を別のセッションに引き継いでほしいという意図で頼んだとき、セッションをどう起動し、起動したセッションをどう扱うか | [session-handoff.md](references/session-handoff.md) | — | — |
 | ツール呼び出しのまとめ方 | ツールを2つ以上続けて呼ぶとき、どうまとめ、どこで分けるか | [tool-call-batching.md](references/tool-call-batching.md) | — | — |
 | スキルの置き場 | スキルをプロジェクトに置くとき、どこに置き、Claude Code と Codex の両方からどう読ませるか | [skill-placement.md](references/skill-placement.md) | — | — |
 | claude.ai のスキルを読ませない | Claude Code に、claude.ai のスキルとプラグインを読ませないとき、どの設定をどこに書くか | [claude-ai-skills.md](references/claude-ai-skills.md) | — | — |
