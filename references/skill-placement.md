@@ -3,7 +3,7 @@ sources:
   S1:
     name: "Claude CodeとCodexのプロジェクトフォルダ共通化"
     url: "https://app.notion.com/p/42df2fd6925e81a4bd6eeab5fa13186a"
-    checked: "2026-12-06"
+    checked: "2026-12-11"
 ---
 
 # スキルの置き場
@@ -46,7 +46,7 @@ sources:
 
 SKILL.md がリポジトリの直下ではなく `skills/<name>/` のような下のフォルダにあるときは、リポジトリを `.agents/repos/<repo>/` に clone し、`.agents/skills/<name>` をスキルのフォルダへのリンクにする。`.agents/repos/` を `.agents/skills/` の中に置かない。更新は、`.agents/repos/<repo>/` で git pull する。
 
-1. （知見）Claude Code も Codex も `skills/` の直下のフォルダしかスキルとして探さないので、リポジトリをそのまま `.agents/skills/` に clone すると読まれない。リンクは辿って、リンク先の SKILL.md を読む。（出典：S1）
+1. （知見）Claude Code は `skills/` の直下のフォルダしかスキルとして探さないので、リポジトリをそのまま `.agents/skills/` に clone すると読まれない。Codex は `skills/` の下のフォルダを深く探すので読み、2つで読まれ方が分かれる。リンクは辿って、リンク先の SKILL.md を読む。（出典：S1）
 2. （知見）`.agents/repos/` を `.agents/skills/` の中に置くと、SKILL.md の無いフォルダがスキルの置き場に並ぶ。（出典：S1）
 3. （原因）公開スキルを入れたとき、SKILL.md が `skills/<name>/` にあり、そのまま clone すると読まれなかった。（発生日：2026-11-18）
 
@@ -61,7 +61,7 @@ SKILL.md がリポジトリの直下ではなく `skills/<name>/` のような�
 スキルは `.agents/skills/<name>/` に1つずつ並べる。複数のスキルを、プラグイン（`.claude-plugin/plugin.json` を置いたフォルダ）にも、フォルダで括った入れ子（`.agents/skills/<まとまり>/<name>/`）にもまとめない。
 
 1. （知見）プラグインは Claude Code だけの仕組みで、Codex では中のスキルが使えない。Claude Code でも、起動フォルダ直下のものしか読まれず、信頼ダイアログの承認が要る。（出典：S1）
-2. （知見）Claude Code も Codex も、`skills/` の直下のフォルダしかスキルとして探さない。（出典：S1）
+2. （知見）Claude Code は `skills/` の直下のフォルダしかスキルとして探さず、入れ子の中のスキルを読まない。Codex は `skills/` の下のフォルダも深く探して読み、2つで読まれ方が分かれる。（出典：S1）
 
 ### 7. プロジェクトには、そのプロジェクトで使うスキルだけを置く
 
