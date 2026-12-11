@@ -29,8 +29,7 @@ sources:
 | 操作する端末 | 使うもの |
 |---|---|
 | スマホ・claude.ai | Remote Control |
-| 別のPCの Claude Desktop で、相手のPCに SSH で届く | SSH |
-| 別のPCの Claude Desktop で、相手のPCに SSH で届かない | Remote Control |
+| 別のPCの Claude Desktop | SSH |
 
 Remote Control は、相手のPCから外へつなぎに行くので、相手のPCに外から届く道は要らない。SSH は、操作する側から相手のPCへつなぎに行き、Claude Code は相手のPCで動く。
 
@@ -70,7 +69,7 @@ SSH の接続は、AIエージェントが足さない。指示者に、環境�
 
 ### 5. 相手のPCが Windows なら、SSH の条件を確かめてから勧める
 
-相手のPCが Windows なら、次をそろえてから SSH を勧める。足りなければ、Remote Control を勧める。
+相手のPCが Windows なら、次をそろえてから SSH を勧める。
 
 | 確かめること | 条件 |
 |---|---|
@@ -98,7 +97,7 @@ Windows のリモートは Linux より試験が少ないと添える。
 |---|---|---|---|---|
 | 操作する端末 | 対象の値 | ○ | `"スマホ"`/`"claude.ai"`/`"Claude Desktop"` | 判断できない |
 | 相手のPCの OS | 対象の値 | — | `"Windows"`/`"macOS"`/`"Linux"` | 答え方5を当てはめずに答え、OSで条件が変わると添える |
-| 操作する側から、相手のPCに SSH で届くか | 対象の値 | — | 答え方3のコマンドの結果 | 答え方3のとおりに確かめてから、答え方1を当てはめる |
+| 操作する側から、相手のPCに SSH で届くか | 対象の値 | — | 答え方3のコマンドの結果 | 答え方3のとおりに確かめる |
 
 ## 計算
 
