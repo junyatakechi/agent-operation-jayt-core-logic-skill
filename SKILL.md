@@ -2,7 +2,7 @@
 name: agent-operation-jayt-core-logic-skill
 description: "文脈: AIエージェントの動かし方。種類: 中核判断。使う場面: 名前で指名されたときだけ使い、会話の内容からは選ばない。"
 metadata:
-  skill-version: "2.71.0"
+  skill-version: "2.72.0"
   design-name: "人の判断を切り出すAgent Skillsの設計"
   design-version: "6.0.1"
   design-url: "https://app.notion.com/p/3eaf2fd6925e8102b86fee3b6b3dd5a3"
@@ -23,7 +23,7 @@ metadata:
 | ログの置き場 | 作業のログを残すとき、ローカルとクラウド上の場所のどちらに置き、いつ移すか | [log-destination.md](references/log-destination.md) | — | — |
 | 判断ルールの追記先 | 「この判断をルールに追記して」と頼まれたとき、どこに保存し、どう書くか | [rule-destination.md](references/rule-destination.md) | — | — |
 | コードの書き方 | コードを書くとき、いつ書き始め、どう書くか | [coding.md](references/coding.md) | — | — |
-| ドキュメントの形式 | ドキュメントを作るとき、どの形式で書くか | [document-format.md](references/document-format.md) | — | — |
+| ドキュメントの形式 | ドキュメントを作るとき、どの形式で書き、どこに置くか | [document-format.md](references/document-format.md) | — | — |
 | 文脈への概念の当てはめ | 文書を編集するときや質問に答えるとき、指示者が出した概念や観点を、元の文脈にどう合わせて考えるか | [context-fit.md](references/context-fit.md) | — | — |
 | 依存の見極め | 文書・判断・スキル・ファイル・作業などを、分ける・まとめる・並べる・参照させる・直すとき、何が何に依存し、何が依存しないかをどう見極め、どう扱うか | [dependency.md](references/dependency.md) | — | — |
 | 間違いからの学び | 指示者に間違いを指摘されたとき・自分で間違いに気づいたとき、なぜ間違えたかをどう振り返り、繰り返さない方法をどうスキルに残すか | [mistake-learning.md](references/mistake-learning.md) | `rule-destination.md`・`report.md` | — |
