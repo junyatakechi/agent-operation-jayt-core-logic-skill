@@ -2,13 +2,13 @@
 
 ## 扱うこと
 
-出先の端末などから、別のPCで Claude Code を動かすとき、Remote Control と SSH のどちらを使い、Remote Control でつながらないときに何を見るか
+出先の端末などから、別のPCで Claude Code を動かすとき、Remote Control と SSH のどちらを使い、Remote Control でつながらないときと、SSH のセッションで確認が多いときに何を見るか
 
 ## 答え方
 
 ### 0. 判断全体
 
-実装の判断。Claude Desktop の Code タブから、別のPCで Claude Code を動かすときに当てはめる。SSH でつなげるかの確かめ方と、SSH の接続の足し方は、この判断では答えない（→ `openssh-generic-logic-skill`）。
+実装の判断。Claude Desktop の Code タブから、別のPCで Claude Code を動かすときに当てはめる。SSH でつなげるかの確かめ方と、SSH の接続の足し方は、この判断では答えない（→ `openssh-generic-logic-skill`）。SSH のセッションで GitHub の認証に失敗したときの扱いは、この判断では答えない（→ [gitとGitHub](git-github.md)）。
 
 ### 1. 操作する端末で選ぶ
 
@@ -23,6 +23,12 @@ Remote Control は、相手のPCから外へつなぎに行くので、相手の
 
 Remote Control で、つながるセッションとつながらないセッションがあると言われたら、まず、相手のPCの Claude Desktop で「新しいセッションを Remote Control につなぐ」（Connect new sessions to Remote Control）がオフかを確かめる。オフなら、手動でオンにしたセッションだけがつながる。次に、そのセッションの Claude Code が止まっていないか（アプリを閉じた・PCがスリープした）を確かめる。設定をオンにするのは指示者に頼む。
 
+### 3. SSH のセッションで確認が多いときは、権限モードを見て、Remote Control には替えない
+
+SSH のセッションは、手元のフォルダで選んだ権限モードを引き継がない。手元の同じパスのフォルダで Bypass permissions を選んでいても、Auto で始まる。SSH のセッションで確認が多い・権限が厳しいと言われたら、まず、そのセッションの権限モードを確かめる。緩めるなら、そのセッションの権限モードのメニューで選び直すよう、指示者に頼む。AIエージェントが自分で緩めない。
+
+確認を減らすために、Remote Control に替えるよう勧めない。スマホや claude.ai からは Bypass permissions を選べず、選べるのは Auto までになる。
+
 ## 判断定数
 
 なし
@@ -36,6 +42,7 @@ Remote Control で、つながるセッションとつながらないセッシ�
 | 材料 | 種類 | 必須 | 形 | 無いとき |
 |---|---|---|---|---|
 | 操作する端末 | 対象の値 | ○ | `"スマホ"`/`"claude.ai"`/`"Claude Desktop"` | 判断できない |
+| SSH のセッションの権限モード | 対象の値 | — | `"Auto"`/`"Bypass permissions"` など、アプリに出ている名前 | 答え方3を当てはめる前に、指示者に確かめる |
 
 ## 計算
 
