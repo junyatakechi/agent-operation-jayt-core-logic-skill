@@ -2,7 +2,7 @@
 name: agent-operation-jayt-core-logic-skill
 description: "文脈: AIエージェントの動かし方。種類: 中核判断。使う場面: 名前で指名されたときだけ使い、会話の内容からは選ばない。"
 metadata:
-  skill-version: "2.91.0"
+  skill-version: "2.92.0"
   design-name: "人の判断を切り出すAgent Skillsの設計"
   design-version: "9.0.0"
   design-url: "https://app.notion.com/p/3eaf2fd6925e8102b86fee3b6b3dd5a3"
@@ -39,7 +39,7 @@ metadata:
 | 利用上限のあとの自動再開 | Claude の利用上限で作業が止まったとき、リセット後に自動で再開させるには何をし、再開しなかったら何を確かめるか | [usage-limit-resume.md](references/usage-limit-resume.md) | — | — |
 | 別のPCでの作業 | 出先の端末などから、別のPCで Claude Code を動かすとき、Remote Control と SSH のどちらを使い、Remote Control でつながらないときと、SSH のセッションで確認が多いときに何を見るか | [remote-machine.md](references/remote-machine.md) | — | — |
 | hooksの置き方 | hooks で判断のファイルを文脈に入れるとき、何をどのイベントに置き、どう分けるか | [hooks-placement.md](references/hooks-placement.md) | — | — |
-| gitとGitHub | commit・push・リポジトリの操作をするとき、AIエージェントがどこまで行い、どのアカウントと認証でつなぎ、pushの結果をどう伝えるか | [git-github.md](references/git-github.md) | — | — |
+| gitとGitHub | commit・push・clone・リポジトリの操作をするとき、AIエージェントがどこまで行い、どのアカウントと認証でつなぎ、pushの結果をどう伝えるか | [git-github.md](references/git-github.md) | — | — |
 
 # このスキルの設計上の決まりごと
 

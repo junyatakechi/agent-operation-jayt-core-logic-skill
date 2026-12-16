@@ -2,7 +2,7 @@
 
 ## 扱うこと
 
-commit・push・リポジトリの操作をするとき、AIエージェントがどこまで行い、どのアカウントと認証でつなぎ、pushの結果をどう伝えるか
+commit・push・clone・リポジトリの操作をするとき、AIエージェントがどこまで行い、どのアカウントと認証でつなぎ、pushの結果をどう伝えるか
 
 ## 答え方
 
@@ -12,7 +12,7 @@ commit・push・リポジトリの操作をするとき、AIエージェント�
 
 ### 1. リモートは基本GitHubを使い、操作も `gh` でAIエージェントが行う
 
-リモートは基本GitHubを使う。リポジトリの作成・改名・pushなど、GitHubの操作も `gh` でAIエージェントが行う。
+リモートは基本GitHubを使う。リポジトリの作成・改名・pushなど、GitHubの操作も `gh` でAIエージェントが行う。ただし、clone には `gh` を使わない（答え方8）。
 
 ### 2. 指示が無ければ、mainブランチで作業してよい
 
@@ -47,6 +47,10 @@ Windowsで動いているセッションが、SSHでつないだもの（環境�
 gitは、リポジトリの所有者ごとに、その所有者のリポジトリを使えるアカウントのSSH鍵でつなぐ。そのPCのgitの設定で、`url.<SSHの宛先>:<所有者>/.insteadOf` に `https://github.com/<所有者>/` を入れ、リポジトリごとのリモートのURLは書き替えない。`pushInsteadOf` にはしない。非公開のリポジトリの取得が失敗したまま残る。2つ目のアカウントからは、`~/.ssh/config` に別の接続名（`HostName github.com` と、そのアカウントの鍵の `IdentityFile`、`IdentitiesOnly yes`）を作り、それを宛先にする。
 
 鍵が無ければ、作ってよいかを指示者に聞き、公開鍵のGitHubへの登録は指示者に頼む。`insteadOf` は、その鍵で対象のリポジトリへの `git ls-remote` が通ってから入れる。先に入れると、そのPCで直接開いたセッションの取得とpushまで失敗する。`gh` の操作はSSH鍵では通らないので、そのPCで直接開いたセッションで行うことを伝える。
+
+### 8. clone は、`git clone` に `https://` のURLを渡して行い、SSHでつなぐ
+
+clone は、`git clone https://github.com/<所有者>/<リポジトリ>.git` で行い、SSHでつなぐ。`gh repo clone <所有者>/<リポジトリ>` と、`git@github.com:` で始まるURLは使わない。どちらも、所有者に関わらず1つ目のアカウントの鍵でつなぐので、別のアカウントでしか読めない非公開のリポジトリは「Repository not found」で失敗する。`https://` のURLなら、答え方7の `insteadOf` が、所有者ごとに正しいSSHの宛先へ書き替える。clone する前に、`git ls-remote --get-url <URL>` の結果が `git@` で始まることを確かめる。`https://` のままで、その所有者のリポジトリを自分のアカウントで使うなら、`insteadOf` がまだ無いので、答え方7のとおりに入れてから clone する。ほかの人の公開リポジトリなら、`https://` のまま clone してよい。
 
 ## 判断定数
 
