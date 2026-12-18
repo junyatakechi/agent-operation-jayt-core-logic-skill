@@ -2,7 +2,7 @@
 name: agent-operation-jayt-core-logic-skill
 description: "文脈: AIエージェントの動かし方。種類: 中核判断。使う場面: 名前で指名されたときだけ使い、会話の内容からは選ばない。"
 metadata:
-  skill-version: "2.94.0"
+  skill-version: "2.95.0"
   design-name: "人の判断を切り出すAgent Skillsの設計"
   design-version: "9.0.0"
   design-url: "https://app.notion.com/p/3eaf2fd6925e8102b86fee3b6b3dd5a3"
@@ -38,7 +38,7 @@ metadata:
 | ツール呼び出しのまとめ方 | ツールを2つ以上続けて呼ぶとき、どうまとめ、どこで分けるか | [tool-call-batching.md](references/tool-call-batching.md) | — | — |
 | 利用上限のあとの自動再開 | Claude の利用上限で作業が止まったとき、リセット後に自動で再開させるには何をし、再開しなかったら何を確かめるか | [usage-limit-resume.md](references/usage-limit-resume.md) | — | — |
 | 別のPCでの作業 | 出先の端末などから、別のPCで Claude Code を動かすとき、Remote Control と SSH のどちらを使い、Remote Control でつながらないときと、SSH のセッションで確認が多いときに何を見るか | [remote-machine.md](references/remote-machine.md) | `tool-permission.md` | — |
-| ツールの許可 | 指示者が、ツールを使うたびに出る確認を減らしたいとき、バイパスと許可ルールのどちらを使い、許可ルールをどこにどう書き、どの権限モードで使うか | [tool-permission.md](references/tool-permission.md) | — | — |
+| ツールの許可 | 指示者が、ツールを使うたびに出る確認を減らしたいとき、バイパスと許可ルールのどちらを使い、許可ルールをどこにどう書き、どの権限モードで使い、そのモードにどう切り替えてもらうか | [tool-permission.md](references/tool-permission.md) | — | — |
 | hooksの置き方 | hooks で判断のファイルを文脈に入れるとき、何をどのイベントに置き、どう分けるか | [hooks-placement.md](references/hooks-placement.md) | — | — |
 | gitとGitHub | commit・push・clone・リポジトリの操作をするとき、AIエージェントがどこまで行い、どのアカウントと認証でつなぎ、pushの結果をどう伝えるか | [git-github.md](references/git-github.md) | — | — |
 
