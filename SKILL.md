@@ -2,7 +2,7 @@
 name: agent-operation-jayt-core-logic-skill
 description: "文脈: AIエージェントの動かし方。種類: 中核判断。使う場面: 名前で指名されたときだけ使い、会話の内容からは選ばない。"
 metadata:
-  skill-version: "2.98.0"
+  skill-version: "2.99.0"
   design-name: "人の判断を切り出すAgent Skillsの設計"
   design-version: "9.0.0"
   design-url: "https://app.notion.com/p/3eaf2fd6925e8102b86fee3b6b3dd5a3"
@@ -15,7 +15,7 @@ metadata:
 | 回答の形式 | 回答を書くとき、どの言語・長さ・形で書くか | [answer-format.md](references/answer-format.md) | — | — |
 | 前提にする地域 | 地域で変わる情報を答えるとき、どの地域を前提にするか | [region.md](references/region.md) | — | — |
 | 調べて答える | 事実の確認・比較・おすすめの選定・理由や原因の説明を求められたとき、どう調べ、どう確かめてから答えるか | [research.md](references/research.md) | `assertion.md`・`region.md` | — |
-| 断定する前の確かめ方 | 回答や報告で事実を断定するとき、何を確かめてから言い、確かめていないことをどう扱うか | [assertion.md](references/assertion.md) | — | — |
+| 断定する前の確かめ方 | 事実を断定するとき、何を確かめてから言い、確かめていないことをどう扱うか | [assertion.md](references/assertion.md) | — | — |
 | 不具合の原因調査 | 不具合や想定外の挙動の原因を調べるとき、どこから調べ、どう原因を確かめるか | [debugging.md](references/debugging.md) | — | — |
 | 確認の取り方 | 指示者の確認を取ってから進める作業で、確認してほしい中身をどう見せ、いつ反映するか | [confirmation.md](references/confirmation.md) | — | — |
 | 判断の任せ方 | 作業を任されたとき、どの判断を推奨案で進め、いつ止まって聞くか | [delegation.md](references/delegation.md) | `confirmation.md` | — |
@@ -28,7 +28,7 @@ metadata:
 | 依存の見極め | 文書・判断・スキル・ファイル・作業などを、分ける・まとめる・並べる・参照させる・直すとき、何が何に依存し、何が依存しないかをどう見極め、どう扱うか | [dependency.md](references/dependency.md) | — | — |
 | 直し方の引き算 | 文書・判断・スキル・コード・設定などを直すとき、今あるものに足すことと、今あるものから引くことの、どちらから考えるか | [subtraction-fix.md](references/subtraction-fix.md) | — | — |
 | 間違いからの学び | 指示者に間違いを指摘されたとき・自分で間違いに気づいたとき、なぜ間違えたかをどう振り返り、繰り返さない方法をどうスキルに残すか | [mistake-learning.md](references/mistake-learning.md) | `rule-destination.md`・`report.md` | — |
-| シェルの使い分け | シェルでコマンドを実行するとき、bash・Git Bash・PowerShell のどれを使い、Windows のプログラムが書いたテキストをどう読むか | [shell.md](references/shell.md) | — | — |
+| シェルの使い分け | シェルでコマンドを実行するとき、bash・Git Bash・PowerShell のどれを使い、Windows のプログラムが書いたテキストをどう読み、標準入力で渡すスクリプトの中で呼ぶコマンドの標準入力をどう扱うか | [shell.md](references/shell.md) | — | — |
 | Pythonスクリプトの起動 | スキルのPythonスクリプトを書く・起動するとき、依存をどう固定し、`python` と `uv run` のどちらで起動するか | [python-launch.md](references/python-launch.md) | — | — |
 | OSに依らないスクリプト | スキルのスクリプトを書くとき、どの実装手段を選び、OSの差と、bash・Node.js の依存をどう扱うか | [os-independent-scripts.md](references/os-independent-scripts.md) | — | — |
 | 日本時間の扱い | 日付や時刻を取る・書くとき、JSTの時刻をどう取り、どう持つか | [timezone.md](references/timezone.md) | — | — |
