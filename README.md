@@ -15,7 +15,7 @@ AIエージェントをどう動かすかについて、作成者が下した中
 プロジェクトのフォルダで、Claude Code では `.claude/skills/` に、Codex では `.agents/skills/` にクローンする。
 
 ```bash
-git clone https://github.com/junyatakechi/agent-operation-jayt-core-logic-skill.git .claude/skills/agent-operation-jayt-core-logic-skill
+git clone https://github.com/takechi-labs/agent-operation-jayt-core-logic-skill.git .claude/skills/agent-operation-jayt-core-logic-skill
 ```
 
 ## セットアップ
